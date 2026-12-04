@@ -1,0 +1,19 @@
+Design Name: braille_top
+Run Directory: /openlane/designs/braille_top/runs/prueba2
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/braille_top/runs/prueba2/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/braille_top/runs/prueba2/logs/signoff/41-braille_top.lef.lvs.log
+Number of nets: 4126                       |Number of nets: 4126                       
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/braille_top/runs/prueba2/logs/signoff/44-arc.log
+Pin violations: 2
+Net violations: 2
