@@ -530,21 +530,6 @@ Trabajo futuro:
 - Probar con usuarios reales.
 - Ampliar las tablas con números y signos.
 
-## Estructura del repositorio
-
-```
-.
-├── README.md
-├── *.v                     Módulos Verilog del diseño (13)
-├── matlab                  Interfaz gráfica de MATLAB (braille_gui)
-└── docs
-    ├── prototipo           Fotos del prototipo, la celda y el teclado
-    ├── quartus             Capturas del Pin Planner
-    ├── matlab              Capturas de la interfaz en cada modo
-    ├── simulaciones        Capturas de las simulaciones en Active-HDL
-    └── openlane            Evidencia del flujo de OpenLane
-        └── reportes        config.json, manufacturability.rpt, metrics.csv
-```
 
 ## Autores
 
